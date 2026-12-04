@@ -1,2 +1,5 @@
 streamlit
 sarvamai
+gtts
+fastapi
+uvicorn
